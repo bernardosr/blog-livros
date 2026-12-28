@@ -1,0 +1,13 @@
+{
+  "name": "blog-livros",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blog pessoal de livros, com backoffice protegido por 2FA.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "ADMIN_PASSWORD=dev-password-123 node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "qrcode": "^1.5.4" }
+}
